@@ -17,6 +17,11 @@ $RECYCLE.BIN/
 log.txt
 npm-debug.log*
 
+yarn.lock
+package-lock.json
+
+android/
+ios/
 /.idea
 /.ionic
 /.sass-cache

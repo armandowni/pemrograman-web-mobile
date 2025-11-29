@@ -16,8 +16,11 @@ export default defineConfig({
       '@': path.resolve(__dirname, './src'),
     },
   },
+  optimizeDeps: {
+    exclude: ['fsevents']
+  },
   test: {
     globals: true,
     environment: 'jsdom'
   }
-})
+} as any)
